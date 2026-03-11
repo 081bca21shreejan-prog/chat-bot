@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Live Chat</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="centerBox">
+
+<h1>💬 Live Chat Room</h1>
+
+<div class="card">
+
+<h3>Create Room</h3>
+
+<form onsubmit="createRoom(); return false;">
+
+<input id="createName" placeholder="Your name" required>
+
+<button>Create Room</button>
+
+</form>
+
+</div>
+
+<div class="divider">OR</div>
+
+<div class="card">
+
+<h3>Join Room</h3>
+
+<form onsubmit="joinRoom(); return false;">
+
+<input id="joinName" placeholder="Your name" required>
+
+<input id="roomCode" placeholder="Room code" required>
+
+<button>Join Chat</button>
+
+</form>
+
+</div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

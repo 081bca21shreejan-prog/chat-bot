@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Chat</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="chatContainer">
+
+<div class="chatHeader">
+
+<div>
+<h3 id="roomDisplay"></h3>
+<div id="onlineCount"></div>
+</div>
+
+<button onclick="copyRoom()">Copy Code</button>
+
+</div>
+
+<div id="messages"></div>
+
+<div id="messages"></div>
+
+<div id="typing"></div>
+
+<form id="chatForm" onsubmit="sendMessage(); return false;">
+
+<textarea id="messageInput" placeholder="Type message..." rows="1"></textarea>
+
+<button type="submit">Send</button>
+
+</form>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
